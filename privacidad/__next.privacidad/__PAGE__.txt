@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/brios-preview/_next/static/chunks/3_hxos4cov7be.js"
+4:"/brios-preview/_next/static/chunks/0elb_9pdfwlpd.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[97367,["$3","$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3","$4"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"container legal-page","children":[["$","h1",null,{"children":"Privacidad"}],["$","p",null,{"className":"legal-pending","data-placeholder":"legal","children":"Texto pendiente de aprobación del cliente. Esta página es informativa para la vista previa local y no constituye una política legal definitiva."}],[["$","p","Esta vista previa no tiene formularios ni una conexión activa a HubSpot. Los enlaces de WhatsApp y teléfono te llevan a los canales de atención de Brios.",{"children":"Esta vista previa no tiene formularios ni una conexión activa a HubSpot. Los enlaces de WhatsApp y teléfono te llevan a los canales de atención de Brios."}],["$","p","El mapa de Google solo se carga si elegís hacerlo. Los servicios externos tienen sus propias condiciones de privacidad.",{"children":"El mapa de Google solo se carga si elegís hacerlo. Los servicios externos tienen sus propias condiciones de privacidad."}],["$","p","Antes de publicar se incorporarán la política aprobada, la identificación del responsable y el contacto de privacidad.",{"children":"Antes de publicar se incorporarán la política aprobada, la identificación del responsable y el contacto de privacidad."}]]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$9"}}]]
+1:[["children",{"s":"privacidad","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacidad | Brios Clínica Veterinaria"}],["$","meta","1",{"name":"description","content":"Veterinaria en La Plata, en consultorio sin turno y a domicilio. WhatsApp para consultas o emergencias. Urgencias 24 h."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Privacidad | Brios Clínica Veterinaria"}],["$","meta","4",{"property":"og:description","content":"Veterinaria en La Plata, en consultorio sin turno y a domicilio. WhatsApp para consultas o emergencias. Urgencias 24 h."}],["$","meta","5",{"property":"og:site_name","content":"Brios Clínica Veterinaria"}],["$","meta","6",{"property":"og:locale","content":"es_AR"}],["$","meta","7",{"property":"og:image","content":"https://jurten.github.io/brios-preview/images/hero.webp"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Privacidad | Brios Clínica Veterinaria"}],["$","meta","11",{"name":"twitter:description","content":"Veterinaria en La Plata, en consultorio sin turno y a domicilio. WhatsApp para consultas o emergencias. Urgencias 24 h."}],["$","meta","12",{"name":"twitter:image","content":"https://jurten.github.io/brios-preview/images/hero.webp"}],["$","link","13",{"rel":"icon","href":"/brios-preview/icon.png?icon.1h760d_cviqsb.png","sizes":"180x180","type":"image/png"}],["$","$L13","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$9"}},"a":"$@15","u":"$@16","b":"Y3m1HjZPgz-kFkLvHt7Ht"}
+d:null
+16:true
+9:300
+9:C
+15:0
+7:"$undefined"
+14:"$undefined"
+e:"$undefined"

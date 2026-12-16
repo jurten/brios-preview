@@ -1,0 +1,6 @@
+:HL["/brios-preview/_next/static/chunks/03opocfji_5e7.css","style"]
+:HL["/brios-preview/_next/static/media/fredoka_latin_wght_normal-s.p.2_8zey5e0wa7e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/brios-preview/_next/static/media/nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"d","k":"alimentos","s":["cookies","privacidad","privacy","thank-you"]},"h":65600,"c":"$Q2"}]]
+0:{"b":"Y3m1HjZPgz-kFkLvHt7Ht","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
